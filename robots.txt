@@ -1,0 +1,13 @@
+User-agent: *
+Allow: /
+
+# Block any administrative or dev directories if added later
+Disallow: /admin/
+Disallow: /dev/
+Disallow: /.well-known/
+
+# Sitemaps
+Sitemap: https://www.cragunmedicallaw.com/sitemap.xml
+
+# Crawl delay (polite)
+Crawl-delay: 1
